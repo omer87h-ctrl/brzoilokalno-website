@@ -3,6 +3,76 @@
   "method": "RSS i urednicki odabrani linkovi",
   "stories": [
     {
+      "title": "Almost every great Black Friday deal is still happening this weekend",
+      "source": "The Verge",
+      "date": "2026-11-28",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Kodak’s ultra-cute Charmera keychain camera is on sale for just $30",
+      "source": "The Verge",
+      "date": "2026-11-28",
+      "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Here are the best Black Friday deals you can still grab for $30 or less",
+      "source": "The Verge",
+      "date": "2026-11-28",
+      "url": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
+      "source": "The Verge",
+      "date": "2026-11-28",
+      "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Here’s how to make that new Black Friday TV look its best",
+      "source": "The Verge",
+      "date": "2026-11-28",
+      "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Scientists create stunning, non-fading paint without a single pigment",
+      "source": "ScienceDaily",
+      "date": "2026-11-28",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+      "source": "ScienceDaily",
+      "date": "2026-11-28",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
       "title": "Apple’s AirPods Pro 3 are a whopping $100 off for Black Friday",
       "source": "The Verge",
       "date": "2026-11-27",
@@ -63,7 +133,7 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "The absolute best Black Friday deals we’ve found (so far)",
+      "title": "The absolute best Black Friday deals you can still get",
       "source": "The Verge",
       "date": "2026-11-27",
       "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
@@ -288,6 +358,26 @@
       "date": "2026-11-27",
       "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
       "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
+      "source": "The Verge",
+      "date": "2026-11-27",
+      "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "We found 60-odd Black Friday deals we love for $100 or less",
+      "source": "The Verge",
+      "date": "2026-11-27",
+      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -1708,96 +1798,6 @@
       "date": "2026-11-21",
       "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
       "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The Xiaomi 18 Pro proves two screens aren’t better than one",
-      "source": "The Verge",
-      "date": "2026-11-21",
-      "url": "https://www.theverge.com/tech/1038562/xiaomi-18-pro-max-review",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The game of the year is finally here",
-      "source": "The Verge",
-      "date": "2026-11-21",
-      "url": "https://www.theverge.com/tech/1039433/gta-vi-alfred-6-clockwisetv-installer",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Harbinger is building the unsexy EVs that keep the economy moving",
-      "source": "The Verge",
-      "date": "2026-11-21",
-      "url": "https://www.theverge.com/transportation/1038448/harbinger-ev-startup-240m-series-d-fedex-army-trucks",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "FBI reportedly hacked again, this time targeting nationwide police database",
-      "source": "BleepingComputer",
-      "date": "2026-11-21",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "After 8 years in space, a groundbreaking X-ray telescope finally opens its eyes",
-      "source": "ScienceDaily",
-      "date": "2026-11-21",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261120075547.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "A decades-old mystery about light could hold the key to faster internet",
-      "source": "ScienceDaily",
-      "date": "2026-11-21",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261119194544.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The UN fails to agree on rules regulating ‘killer robots’",
-      "source": "The Verge AI",
-      "date": "2026-11-21",
-      "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Can Anthropic afford to put safety first?",
-      "source": "The Verge AI",
-      "date": "2026-11-21",
-      "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Amazon is complaining about NYC Council on shipping labels, too",
-      "source": "The Verge",
-      "date": "2026-11-21",
-      "url": "https://www.theverge.com/tech/1039564/amazon-nyc-council-packages-shipping-label",
-      "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
