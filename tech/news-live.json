@@ -1,12 +1,132 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "method": "automatski-rss",
   "stories": [
     {
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "title": "The best Cyber Monday deals on our favorite smart home gear",
       "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The AO3 outage that threw the fanfic world into chaos",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The best Cyber Monday deals you can already shop",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "source": "BleepingComputer",
+      "date": "2026-11-29",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "source": "BleepingComputer",
+      "date": "2026-11-29",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
+      "source": "ScienceDaily",
+      "date": "2026-11-29",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+      "source": "ScienceDaily",
+      "date": "2026-11-29",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+      "source": "ScienceDaily",
+      "date": "2026-11-29",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Black hole collisions may obey a surprisingly simple law of nature",
+      "source": "ScienceDaily",
+      "date": "2026-11-29",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "source": "The Verge AI",
       "date": "2026-11-28",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "category": "AI",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Almost every great Black Friday deal is still available",
+      "source": "The Verge",
+      "date": "2026-11-28",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
       "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -27,56 +147,6 @@
       "source": "The Verge",
       "date": "2026-11-28",
       "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "People are pissed about Shrek 5’s new look",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Almost every great Black Friday deal is still happening this weekend",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
       "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -183,26 +253,6 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "source": "BleepingComputer",
-      "date": "2026-11-27",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "source": "BleepingComputer",
-      "date": "2026-11-27",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
       "source": "ScienceDaily",
       "date": "2026-11-27",
@@ -223,16 +273,6 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Scientists identify two ages when children may be most vulnerable to screen time",
-      "source": "ScienceDaily",
-      "date": "2026-11-27",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
       "source": "The Verge AI",
       "date": "2026-11-26",
@@ -243,30 +283,10 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Deep beneath Australia, hidden caves could unlock the secrets of alien worlds",
-      "source": "ScienceDaily",
-      "date": "2026-11-26",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
       "source": "NASA",
       "date": "2026-11-25",
       "url": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Childhood, Career Come Full Circle for Budget Analyst at NASA Goddard",
-      "source": "NASA",
-      "date": "2026-11-25",
-      "url": "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard/",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -318,26 +338,6 @@
       "date": "2026-11-25",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
       "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "A space telescope hunting for dark matter just discovered something unexpected",
-      "source": "ScienceDaily",
-      "date": "2026-11-25",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
-      "source": "ScienceDaily",
-      "date": "2026-11-25",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
-      "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."

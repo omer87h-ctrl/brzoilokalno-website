@@ -1,9 +1,119 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "method": "RSS i urednicki odabrani linkovi",
   "stories": [
     {
-      "title": "Almost every great Black Friday deal is still happening this weekend",
+      "title": "The best Cyber Monday deals on our favorite smart home gear",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The AO3 outage that threw the fanfic world into chaos",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The best Cyber Monday deals you can already shop",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "source": "BleepingComputer",
+      "date": "2026-11-29",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "source": "BleepingComputer",
+      "date": "2026-11-29",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
+      "source": "ScienceDaily",
+      "date": "2026-11-29",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+      "source": "ScienceDaily",
+      "date": "2026-11-29",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+      "source": "ScienceDaily",
+      "date": "2026-11-29",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Black hole collisions may obey a surprisingly simple law of nature",
+      "source": "ScienceDaily",
+      "date": "2026-11-29",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Almost every great Black Friday deal is still available",
       "source": "The Verge",
       "date": "2026-11-28",
       "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
@@ -74,10 +184,10 @@
     },
     {
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-11-28",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -1688,116 +1798,6 @@
       "date": "2026-11-23",
       "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
       "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Microsoft Azure flaw exploited to steal customers' API credentials",
-      "source": "BleepingComputer",
-      "date": "2026-11-23",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Spanish LaLiga confirms hackers stole soccer fans’ personal data",
-      "source": "BleepingComputer",
-      "date": "2026-11-23",
-      "url": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "How Tamagotchis got us hooked on digital pets",
-      "source": "The Verge",
-      "date": "2026-11-22",
-      "url": "https://www.theverge.com/podcast/1039716/tamagotchi-history-digital-pets-anniversary",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Your questions about Apple HomeView’s audio, answered",
-      "source": "The Verge",
-      "date": "2026-11-22",
-      "url": "https://www.theverge.com/tech/1038713/apple-homeview-audio-smart-speaker-spotify-airplay",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The vibe-coding revolution is coming to all the gadgets",
-      "source": "The Verge AI",
-      "date": "2026-11-22",
-      "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "65 Years of Human Spaceflight at NASA Johnson",
-      "source": "NASA",
-      "date": "2026-11-22",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/65-years-of-human-spaceflight-at-nasa-johnson/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "We haven’t seen the last of the major tech outages",
-      "source": "The Verge AI",
-      "date": "2026-11-22",
-      "url": "https://www.theverge.com/tech/1039851/major-tech-outages",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-      "source": "The Verge AI",
-      "date": "2026-11-22",
-      "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Delta flights in and out of Atlanta delayed due to system outage",
-      "source": "The Verge",
-      "date": "2026-11-22",
-      "url": "https://www.theverge.com/transportation/1039779/delta-flights-delayed-system-outage",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Some of our favorite Switch 2 games are cheaper through Black Friday",
-      "source": "The Verge",
-      "date": "2026-11-22",
-      "url": "https://www.theverge.com/gadgets/1037313/nintendo-switch-2-game-black-friday-cyber-monday-deal-sale",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Sheherazaad’s Khudgarzi is gorgeous, ‘genre-chaotic’ South Asian folk",
-      "source": "The Verge",
-      "date": "2026-11-22",
-      "url": "https://www.theverge.com/entertainment/1039762/sheherazaad-khudgarzi-review",
-      "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
