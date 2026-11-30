@@ -1,42 +1,22 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "method": "automatski-rss",
   "stories": [
     {
-      "title": "The best Cyber Monday deals on our favorite smart home gear",
-      "source": "The Verge",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "source": "NASA",
       "date": "2026-11-29",
-      "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
-      "category": "TEHNOLOGIJA",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
       "source": "The Verge",
       "date": "2026-11-29",
-      "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
-      "source": "The Verge",
-      "date": "2026-11-29",
-      "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The AO3 outage that threw the fanfic world into chaos",
-      "source": "The Verge",
-      "date": "2026-11-29",
-      "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
       "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -47,6 +27,66 @@
       "source": "The Verge",
       "date": "2026-11-29",
       "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "These are some of our favorite Cyber Monday deals under $100",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+      "source": "The Verge",
+      "date": "2026-11-29",
+      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
       "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -118,36 +158,6 @@
       "date": "2026-11-28",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
       "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Almost every great Black Friday deal is still available",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "A tech girlie’s Black Friday guide to fabulous nails",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-      "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -327,16 +337,6 @@
       "source": "The Verge AI",
       "date": "2026-11-25",
       "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Has vibe coding made open source the new normal for synths?",
-      "source": "The Verge AI",
-      "date": "2026-11-25",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
       "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
