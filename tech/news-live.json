@@ -3,6 +3,56 @@
   "method": "automatski-rss",
   "stories": [
     {
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "source": "The Verge",
+      "date": "2026-12-06",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "There are too many yearly app recaps",
+      "source": "The Verge",
+      "date": "2026-12-06",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "source": "BleepingComputer",
+      "date": "2026-12-06",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The same physics that holds matter together could be driving the universe apart",
+      "source": "ScienceDaily",
+      "date": "2026-12-06",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+      "source": "ScienceDaily",
+      "date": "2026-12-06",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "source": "The Verge",
       "date": "2026-12-05",
@@ -24,10 +74,10 @@
     },
     {
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-05",
       "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -73,16 +123,6 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Solitaire is having a moment",
-      "source": "The Verge",
-      "date": "2026-12-05",
-      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "Mixpanel discloses new security breach impacting customers",
       "source": "BleepingComputer",
       "date": "2026-12-05",
@@ -118,6 +158,26 @@
       "date": "2026-12-05",
       "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
       "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "source": "ScienceDaily",
+      "date": "2026-12-05",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "MIT scientists reveal the hidden death toll of America’s data centers",
+      "source": "ScienceDaily",
+      "date": "2026-12-05",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+      "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -213,16 +273,6 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "source": "BleepingComputer",
-      "date": "2026-12-04",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "Light reveals the invisible flaws in next-generation semiconductors",
       "source": "ScienceDaily",
       "date": "2026-12-04",
@@ -247,16 +297,6 @@
       "source": "NASA",
       "date": "2026-12-03",
       "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "source": "NASA",
-      "date": "2026-12-03",
-      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -293,50 +333,10 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-      "source": "ScienceDaily",
-      "date": "2026-12-03",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Galileo may have built a remarkable telescope that history forgot",
-      "source": "ScienceDaily",
-      "date": "2026-12-03",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
       "source": "ScienceDaily",
       "date": "2026-12-02",
       "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "A star exploded nearly 850 years ago but somehow survived",
-      "source": "ScienceDaily",
-      "date": "2026-12-01",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "This bullet-stopping metal foam could make cars dramatically safer",
-      "source": "ScienceDaily",
-      "date": "2026-11-30",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
