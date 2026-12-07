@@ -3,6 +3,196 @@
   "method": "RSS i urednicki odabrani linkovi",
   "stories": [
     {
+      "title": "NASA Heliophysics Prize",
+      "source": "NASA",
+      "date": "2026-12-07",
+      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "source": "The Verge",
+      "date": "2026-12-07",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Welcome to the age of AI paranoia",
+      "source": "The Verge AI",
+      "date": "2026-12-07",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "category": "AI",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The PlayStation 5 is back in stock",
+      "source": "The Verge",
+      "date": "2026-12-07",
+      "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
+      "source": "The Verge",
+      "date": "2026-12-07",
+      "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Xbox now lets you sign in with a Google or Apple account",
+      "source": "The Verge",
+      "date": "2026-12-07",
+      "url": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Reddit is now using age prediction globally",
+      "source": "The Verge",
+      "date": "2026-12-07",
+      "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The Light Phone is getting its own kind of app store",
+      "source": "The Verge",
+      "date": "2026-12-07",
+      "url": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
+      "source": "The Verge",
+      "date": "2026-12-07",
+      "url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
+      "source": "The Verge",
+      "date": "2026-12-07",
+      "url": "https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "source": "BleepingComputer",
+      "date": "2026-12-07",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "source": "BleepingComputer",
+      "date": "2026-12-07",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "source": "BleepingComputer",
+      "date": "2026-12-07",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "source": "BleepingComputer",
+      "date": "2026-12-07",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "source": "BleepingComputer",
+      "date": "2026-12-07",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-07",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-07",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Stretching diamonds unlocks a hidden quantum power",
+      "source": "ScienceDaily",
+      "date": "2026-12-07",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+      "source": "ScienceDaily",
+      "date": "2026-12-07",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
       "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
       "source": "The Verge",
       "date": "2026-12-06",
@@ -54,20 +244,20 @@
     },
     {
       "title": "Apple could build an App Store for AI agents",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-06",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
       "title": "YouTube is demonetizing AI music",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-06",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -118,6 +308,16 @@
       "date": "2026-12-06",
       "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
       "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+      "source": "ScienceDaily",
+      "date": "2026-12-06",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+      "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -174,10 +374,10 @@
     },
     {
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-05",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -1598,206 +1798,6 @@
       "date": "2026-11-29",
       "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
       "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
-      "source": "ScienceDaily",
-      "date": "2026-11-29",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Black hole collisions may obey a surprisingly simple law of nature",
-      "source": "ScienceDaily",
-      "date": "2026-11-29",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "These are some of our favorite Cyber Monday deals under $100",
-      "source": "The Verge",
-      "date": "2026-11-29",
-      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "source": "NASA",
-      "date": "2026-11-29",
-      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "source": "The Verge AI",
-      "date": "2026-11-29",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-      "source": "The Verge",
-      "date": "2026-11-29",
-      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-      "source": "The Verge",
-      "date": "2026-11-29",
-      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "RuneScape breached, dev says change your password ASAP",
-      "source": "The Verge",
-      "date": "2026-11-29",
-      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
-      "source": "The Verge",
-      "date": "2026-11-29",
-      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Almost every great Black Friday deal is still available",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Kodak’s ultra-cute Charmera keychain camera is on sale for just $30",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Here’s how to make that new Black Friday TV look its best",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Scientists create stunning, non-fading paint without a single pigment",
-      "source": "ScienceDaily",
-      "date": "2026-11-28",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-      "source": "ScienceDaily",
-      "date": "2026-11-28",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "source": "The Verge AI",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "A tech girlie’s Black Friday guide to fabulous nails",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "People are pissed about Shrek 5’s new look",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-      "source": "The Verge",
-      "date": "2026-11-28",
-      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-      "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
