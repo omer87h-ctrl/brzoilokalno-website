@@ -1,32 +1,332 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "method": "automatski-rss",
   "stories": [
     {
-      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "title": "Historical Wind Tunnel Gallery",
       "source": "NASA",
-      "date": "2026-12-10",
-      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+      "date": "2026-12-11",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Replica Spacesuit at Embassy of Italy",
+      "title": "Basic Object Motion",
       "source": "NASA",
-      "date": "2026-12-10",
-      "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+      "date": "2026-12-11",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+      "title": "Motion of Free Falling Object",
       "source": "NASA",
-      "date": "2026-12-10",
-      "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+      "date": "2026-12-11",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Free Fall without Air Resistance",
+      "source": "NASA",
+      "date": "2026-12-11",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Falling Object with Air Resistance",
+      "source": "NASA",
+      "date": "2026-12-11",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Aircraft Motion – Newton’s first law",
+      "source": "NASA",
+      "date": "2026-12-11",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Aircraft Translations",
+      "source": "NASA",
+      "date": "2026-12-11",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Airplane Parts and Function",
+      "source": "NASA",
+      "date": "2026-12-11",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "source": "The Verge",
+      "date": "2026-12-11",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "source": "The Verge",
+      "date": "2026-12-11",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The minimalist phones are starting to figure it out",
+      "source": "The Verge AI",
+      "date": "2026-12-11",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "category": "AI",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Meta’s Muse Charm is a little too cute",
+      "source": "The Verge AI",
+      "date": "2026-12-11",
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "category": "AI",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "source": "The Verge AI",
+      "date": "2026-12-11",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "category": "AI",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "source": "The Verge AI",
+      "date": "2026-12-11",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "category": "AI",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "source": "The Verge",
+      "date": "2026-12-11",
+      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Matic is making a robot with arms",
+      "source": "The Verge",
+      "date": "2026-12-11",
+      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The Verge’s 2026 holiday gift guide",
+      "source": "The Verge",
+      "date": "2026-12-11",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+      "source": "The Verge",
+      "date": "2026-12-11",
+      "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy",
+      "source": "The Verge",
+      "date": "2026-12-11",
+      "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Amazon’s newest Kindles just received their first big discount",
+      "source": "The Verge",
+      "date": "2026-12-11",
+      "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "source": "BleepingComputer",
+      "date": "2026-12-11",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "source": "BleepingComputer",
+      "date": "2026-12-11",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "source": "BleepingComputer",
+      "date": "2026-12-11",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "source": "BleepingComputer",
+      "date": "2026-12-11",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "source": "BleepingComputer",
+      "date": "2026-12-11",
+      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "source": "BleepingComputer",
+      "date": "2026-12-11",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "source": "BleepingComputer",
+      "date": "2026-12-11",
+      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "source": "BleepingComputer",
+      "date": "2026-12-11",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "source": "ScienceDaily",
+      "date": "2026-12-11",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+      "source": "ScienceDaily",
+      "date": "2026-12-11",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "After eight years in space, two spacecraft make history at Mercury",
+      "source": "ScienceDaily",
+      "date": "2026-12-11",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "source": "ScienceDaily",
+      "date": "2026-12-11",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+      "source": "ScienceDaily",
+      "date": "2026-12-11",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -34,190 +334,20 @@
     },
     {
       "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-10",
       "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
       "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-10",
       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "source": "The Verge",
-      "date": "2026-12-10",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Cryptography for normies",
-      "source": "The Verge AI",
-      "date": "2026-12-10",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
       "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "source": "The Verge AI",
-      "date": "2026-12-10",
-      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "source": "The Verge AI",
-      "date": "2026-12-10",
-      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-      "source": "The Verge",
-      "date": "2026-12-10",
-      "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The PlayStation 5 is back in stock, likely for a very limited time",
-      "source": "The Verge",
-      "date": "2026-12-10",
-      "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The FCC has failed to whack DJI’s latest mole",
-      "source": "The Verge",
-      "date": "2026-12-10",
-      "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The Verge’s 2026 holiday gift guide for moms",
-      "source": "The Verge",
-      "date": "2026-12-10",
-      "url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
-      "source": "The Verge",
-      "date": "2026-12-10",
-      "url": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-10",
-      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "source": "BleepingComputer",
-      "date": "2026-12-10",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-10",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "source": "BleepingComputer",
-      "date": "2026-12-10",
-      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "source": "BleepingComputer",
-      "date": "2026-12-10",
-      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-10",
-      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Nestlé confirms cyberattack impacting customer, partner data",
-      "source": "BleepingComputer",
-      "date": "2026-12-10",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-      "source": "BleepingComputer",
-      "date": "2026-12-10",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-      "category": "SIGURNOST",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -247,96 +377,6 @@
       "source": "ScienceDaily",
       "date": "2026-12-10",
       "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Astronomers discover the first known “disappearing planet”",
-      "source": "ScienceDaily",
-      "date": "2026-12-10",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-      "source": "ScienceDaily",
-      "date": "2026-12-10",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "source": "NASA",
-      "date": "2026-12-09",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-      "source": "NASA",
-      "date": "2026-12-09",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "source": "The Verge AI",
-      "date": "2026-12-09",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "source": "The Verge AI",
-      "date": "2026-12-09",
-      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
-      "source": "ScienceDaily",
-      "date": "2026-12-09",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-      "source": "ScienceDaily",
-      "date": "2026-12-09",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-      "source": "ScienceDaily",
-      "date": "2026-12-08",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
