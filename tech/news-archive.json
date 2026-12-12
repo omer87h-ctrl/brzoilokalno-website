@@ -1,7 +1,167 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "method": "RSS i urednicki odabrani linkovi",
   "stories": [
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "source": "The Verge",
+      "date": "2026-12-12",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "source": "The Verge",
+      "date": "2026-12-12",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "source": "The Verge AI",
+      "date": "2026-12-12",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "category": "AI",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "source": "The Verge",
+      "date": "2026-12-12",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Ledger tells Taproot users to move funds",
+      "source": "The Verge",
+      "date": "2026-12-12",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "source": "The Verge",
+      "date": "2026-12-12",
+      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "source": "The Verge",
+      "date": "2026-12-12",
+      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "source": "The Verge",
+      "date": "2026-12-12",
+      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Time to get back into Fortnite",
+      "source": "The Verge",
+      "date": "2026-12-12",
+      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "source": "BleepingComputer",
+      "date": "2026-12-12",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "source": "BleepingComputer",
+      "date": "2026-12-12",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "source": "BleepingComputer",
+      "date": "2026-12-12",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "source": "ScienceDaily",
+      "date": "2026-12-12",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+      "source": "ScienceDaily",
+      "date": "2026-12-12",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+      "source": "ScienceDaily",
+      "date": "2026-12-12",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
+      "source": "ScienceDaily",
+      "date": "2026-12-12",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
     {
       "title": "The Verge’s 2026 holiday gift guide",
       "source": "The Verge",
@@ -94,20 +254,20 @@
     },
     {
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-11",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-11",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -1637,166 +1797,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-04",
       "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "source": "BleepingComputer",
-      "date": "2026-12-04",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "source": "BleepingComputer",
-      "date": "2026-12-04",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "source": "The Verge AI",
-      "date": "2026-12-04",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "source": "The Verge AI",
-      "date": "2026-12-04",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "source": "The Verge AI",
-      "date": "2026-12-04",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "source": "The Verge",
-      "date": "2026-12-04",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "source": "The Verge",
-      "date": "2026-12-04",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Drugs aren’t good for everyone",
-      "source": "The Verge",
-      "date": "2026-12-04",
-      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "source": "The Verge",
-      "date": "2026-12-04",
-      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "source": "The Verge",
-      "date": "2026-12-04",
-      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Sonos adds iPhone home screen widgets to its iOS app",
-      "source": "The Verge",
-      "date": "2026-12-04",
-      "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "source": "BleepingComputer",
-      "date": "2026-12-04",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "source": "BleepingComputer",
-      "date": "2026-12-04",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "source": "BleepingComputer",
-      "date": "2026-12-04",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "source": "BleepingComputer",
-      "date": "2026-12-04",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "source": "BleepingComputer",
-      "date": "2026-12-04",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
       "category": "SIGURNOST",
       "kind": "vanjski",
       "origin": "automatski-rss",
