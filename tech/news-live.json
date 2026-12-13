@@ -1,7 +1,117 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "method": "automatski-rss",
   "stories": [
+    {
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "source": "NASA",
+      "date": "2026-12-13",
+      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "source": "The Verge",
+      "date": "2026-12-13",
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+      "source": "The Verge",
+      "date": "2026-12-13",
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "My favorite albums of 2026",
+      "source": "The Verge",
+      "date": "2026-12-13",
+      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Sega wants players to vote on what franchise to bring back in 2027",
+      "source": "The Verge",
+      "date": "2026-12-13",
+      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Boox’s Picco takes the tiny e-reader crown",
+      "source": "The Verge",
+      "date": "2026-12-13",
+      "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Why I’m returning the hottest cameras of the year",
+      "source": "The Verge",
+      "date": "2026-12-13",
+      "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+      "source": "The Verge",
+      "date": "2026-12-13",
+      "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "source": "BleepingComputer",
+      "date": "2026-12-13",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Time itself may have a tiny flaw that no clock can escape",
+      "source": "ScienceDaily",
+      "date": "2026-12-13",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+      "source": "ScienceDaily",
+      "date": "2026-12-13",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
     {
       "title": "Researchers derailed AI cyberattacks with video games",
       "source": "The Verge",
@@ -14,10 +124,10 @@
     },
     {
       "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-12",
       "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -28,66 +138,6 @@
       "date": "2026-12-12",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
       "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-      "source": "The Verge",
-      "date": "2026-12-12",
-      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Ledger tells Taproot users to move funds",
-      "source": "The Verge",
-      "date": "2026-12-12",
-      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Boys Noize on his tech obsessions and investing in yourself",
-      "source": "The Verge",
-      "date": "2026-12-12",
-      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Why the SpaceX-Tesla merger fell apart",
-      "source": "The Verge",
-      "date": "2026-12-12",
-      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-      "source": "The Verge",
-      "date": "2026-12-12",
-      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Time to get back into Fortnite",
-      "source": "The Verge",
-      "date": "2026-12-12",
-      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-      "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -147,16 +197,6 @@
       "source": "ScienceDaily",
       "date": "2026-12-12",
       "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
-      "source": "ScienceDaily",
-      "date": "2026-12-12",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -227,16 +267,6 @@
       "source": "NASA",
       "date": "2026-12-11",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Airplane Parts and Function",
-      "source": "NASA",
-      "date": "2026-12-11",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -333,16 +363,6 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "source": "BleepingComputer",
-      "date": "2026-12-11",
-      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "Earth may owe its existence to giant magnetic storms on dying stars",
       "source": "ScienceDaily",
       "date": "2026-12-11",
@@ -367,16 +387,6 @@
       "source": "ScienceDaily",
       "date": "2026-12-11",
       "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
-      "source": "ScienceDaily",
-      "date": "2026-12-10",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
