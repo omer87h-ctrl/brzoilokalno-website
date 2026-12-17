@@ -3,6 +3,76 @@
   "method": "RSS i urednicki odabrani linkovi",
   "stories": [
     {
+      "title": "Your Govee smart Christmas lights could have given a hacker your home address",
+      "source": "The Verge",
+      "date": "2026-12-17",
+      "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Tesla spent 2026 quietly quitting the car business",
+      "source": "The Verge",
+      "date": "2026-12-17",
+      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Google is limiting Search results for users who aren’t signed in",
+      "source": "The Verge",
+      "date": "2026-12-17",
+      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "source": "BleepingComputer",
+      "date": "2026-12-17",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-17",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "source": "BleepingComputer",
+      "date": "2026-12-17",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "source": "BleepingComputer",
+      "date": "2026-12-17",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
       "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
       "source": "NASA",
       "date": "2026-12-16",
@@ -234,20 +304,20 @@
     },
     {
       "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-16",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
       "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-16",
       "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -1728,76 +1798,6 @@
       "date": "2026-12-10",
       "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
       "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
-      "source": "ScienceDaily",
-      "date": "2026-12-10",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-      "source": "ScienceDaily",
-      "date": "2026-12-10",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The next big weight-loss drug is already raising unexpected safety questions",
-      "source": "ScienceDaily",
-      "date": "2026-12-10",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Astronomers discover the first known “disappearing planet”",
-      "source": "ScienceDaily",
-      "date": "2026-12-10",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-      "source": "ScienceDaily",
-      "date": "2026-12-10",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-      "source": "NASA",
-      "date": "2026-12-09",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-      "source": "NASA",
-      "date": "2026-12-09",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
-      "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
