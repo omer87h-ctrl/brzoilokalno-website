@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "method": "RSS i urednicki odabrani linkovi",
   "stories": [
     {
@@ -34,20 +34,20 @@
     },
     {
       "title": "OpenAI thinks AI agents need to get simpler",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-16",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
       "title": "Photoshop and Lightroom will let you disable generative AI",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-16",
       "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -228,6 +228,146 @@
       "date": "2026-12-16",
       "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
       "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "source": "The Verge",
+      "date": "2026-12-16",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "source": "The Verge",
+      "date": "2026-12-16",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "source": "The Verge",
+      "date": "2026-12-16",
+      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "source": "The Verge",
+      "date": "2026-12-16",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Alexa is coming to the Amazon Photos app",
+      "source": "The Verge",
+      "date": "2026-12-16",
+      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "source": "The Verge",
+      "date": "2026-12-16",
+      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "I tested several cases for the Switch 2 and these are the best",
+      "source": "The Verge",
+      "date": "2026-12-16",
+      "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Even Apple can’t make ‘health age’ a good idea",
+      "source": "The Verge",
+      "date": "2026-12-16",
+      "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "source": "BleepingComputer",
+      "date": "2026-12-16",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "source": "BleepingComputer",
+      "date": "2026-12-16",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Resy dining reservation service taken offline after security incident",
+      "source": "BleepingComputer",
+      "date": "2026-12-16",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "source": "BleepingComputer",
+      "date": "2026-12-16",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-16",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "source": "BleepingComputer",
+      "date": "2026-12-16",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "category": "SIGURNOST",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -1658,146 +1798,6 @@
       "date": "2026-12-09",
       "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
       "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "A Colorful View from the International Space Station",
-      "source": "NASA",
-      "date": "2026-12-09",
-      "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-      "source": "NASA",
-      "date": "2026-12-09",
-      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-      "source": "NASA",
-      "date": "2026-12-09",
-      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "source": "The Verge AI",
-      "date": "2026-12-09",
-      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The transition to post-quantum cryptography is urgent but confusing",
-      "source": "The Verge AI",
-      "date": "2026-12-09",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "source": "The Verge AI",
-      "date": "2026-12-09",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "source": "The Verge AI",
-      "date": "2026-12-09",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Just how shady is Trump’s Nvidia stock?",
-      "source": "The Verge",
-      "date": "2026-12-09",
-      "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The Verge’s 2026 gift guide for dads",
-      "source": "The Verge",
-      "date": "2026-12-09",
-      "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Here are the shipping deadlines to send your holiday gifts on time",
-      "source": "The Verge",
-      "date": "2026-12-09",
-      "url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "YouTube now shows different thumbnails to different people",
-      "source": "The Verge",
-      "date": "2026-12-09",
-      "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
-      "source": "The Verge",
-      "date": "2026-12-09",
-      "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
-      "source": "The Verge",
-      "date": "2026-12-09",
-      "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Kodak brings back microfilm as a backup against digital data loss",
-      "source": "The Verge",
-      "date": "2026-12-09",
-      "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
-      "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
