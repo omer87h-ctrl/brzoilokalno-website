@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "method": "automatski-rss",
   "stories": [
+    {
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "source": "NASA",
+      "date": "2026-12-19",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "source": "NASA",
+      "date": "2026-12-18",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
     {
       "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
       "source": "NASA",
@@ -53,40 +73,40 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "source": "NASA",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "source": "The Verge",
       "date": "2026-12-18",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-      "category": "NAUKA",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-      "source": "NASA",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "source": "The Verge",
       "date": "2026-12-18",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "LEAP: Legged Exploration Across the Plume",
-      "source": "NASA",
-      "date": "2026-12-18",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
-      "category": "NAUKA",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-18",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "category": "AI",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "source": "The Verge",
+      "date": "2026-12-18",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
       "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -143,21 +163,11 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "source": "The Verge",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "source": "BleepingComputer",
       "date": "2026-12-18",
-      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Silksong’s first expansion feels like a grand pirate adventure",
-      "source": "The Verge",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-      "category": "TEHNOLOGIJA",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "category": "SIGURNOST",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -227,16 +237,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-18",
       "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "1Password links November security breach to fake job interview",
-      "source": "BleepingComputer",
-      "date": "2026-12-18",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
       "category": "SIGURNOST",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -323,16 +323,6 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "source": "The Verge AI",
-      "date": "2026-12-17",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
       "source": "ScienceDaily",
       "date": "2026-12-17",
@@ -348,16 +338,6 @@
       "date": "2026-12-17",
       "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
       "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "source": "The Verge AI",
-      "date": "2026-12-16",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
