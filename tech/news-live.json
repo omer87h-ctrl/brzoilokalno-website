@@ -13,6 +13,46 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
+      "title": "The Verge’s 2026 holiday gift guide",
+      "source": "The Verge",
+      "date": "2026-12-20",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "source": "The Verge",
+      "date": "2026-12-20",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The US is supercharging car dependency",
+      "source": "The Verge",
+      "date": "2026-12-20",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "source": "BleepingComputer",
+      "date": "2026-12-20",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
       "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
       "source": "NASA",
       "date": "2026-12-19",
@@ -44,10 +84,10 @@
     },
     {
       "title": "Our favorite Installer things of 2026",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-19",
       "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -67,16 +107,6 @@
       "source": "The Verge",
       "date": "2026-12-19",
       "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "source": "The Verge",
-      "date": "2026-12-19",
-      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
       "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -183,16 +213,6 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "source": "The Verge",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "source": "BleepingComputer",
       "date": "2026-12-18",
@@ -243,16 +263,6 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-18",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "Engineers create revolutionary new sound technology that could transform music",
       "source": "ScienceDaily",
       "date": "2026-12-18",
@@ -287,16 +297,6 @@
       "source": "The Verge AI",
       "date": "2026-12-17",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "source": "The Verge AI",
-      "date": "2026-12-17",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
       "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
