@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "method": "RSS i urednicki odabrani linkovi",
   "stories": [
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "source": "The Verge",
+      "date": "2026-12-20",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
     {
       "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
       "source": "NASA",
@@ -404,10 +414,10 @@
     },
     {
       "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-18",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -1787,16 +1797,6 @@
       "source": "ScienceDaily",
       "date": "2026-12-13",
       "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
-      "source": "ScienceDaily",
-      "date": "2026-12-13",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
