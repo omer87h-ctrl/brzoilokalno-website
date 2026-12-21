@@ -1,13 +1,123 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "method": "automatski-rss",
   "stories": [
     {
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "source": "The Verge",
+      "date": "2026-12-21",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "source": "The Verge",
+      "date": "2026-12-21",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "When we look at AI all we see is ourselves",
+      "source": "The Verge",
+      "date": "2026-12-21",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "We’re getting a Halo movie and Warcraft TV series",
+      "source": "The Verge",
+      "date": "2026-12-21",
+      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "source": "BleepingComputer",
+      "date": "2026-12-21",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "source": "BleepingComputer",
+      "date": "2026-12-21",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "European railway operator Eurostar discloses data breach",
+      "source": "BleepingComputer",
+      "date": "2026-12-21",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "source": "BleepingComputer",
+      "date": "2026-12-21",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+      "source": "ScienceDaily",
+      "date": "2026-12-21",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Scientists discover a better way to make materials glow in the dark",
+      "source": "ScienceDaily",
+      "date": "2026-12-21",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
       "source": "The Verge",
       "date": "2026-12-20",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "source": "The Verge AI",
+      "date": "2026-12-20",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -53,6 +163,16 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
+      "title": "Scientists discover a hidden weakness in “forever chemicals”",
+      "source": "ScienceDaily",
+      "date": "2026-12-20",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
       "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
       "source": "NASA",
       "date": "2026-12-19",
@@ -64,20 +184,20 @@
     },
     {
       "title": "The year AI got better, and the backlash got worse",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-19",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
       "title": "Of course AI can’t make GTA VI",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-19",
       "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -88,26 +208,6 @@
       "date": "2026-12-19",
       "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
       "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "source": "The Verge",
-      "date": "2026-12-19",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The Verge’s 2026 holiday gift guide for kids",
-      "source": "The Verge",
-      "date": "2026-12-19",
-      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-      "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -128,6 +228,26 @@
       "date": "2026-12-19",
       "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
+      "source": "ScienceDaily",
+      "date": "2026-12-19",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "AI can predict your risk of death from just one photo of your face",
+      "source": "ScienceDaily",
+      "date": "2026-12-19",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+      "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -173,90 +293,10 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "source": "NASA",
-      "date": "2026-12-18",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "source": "The Verge AI",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "source": "The Verge AI",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "source": "The Verge AI",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "source": "BleepingComputer",
       "date": "2026-12-18",
       "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "source": "BleepingComputer",
-      "date": "2026-12-18",
-      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "source": "BleepingComputer",
-      "date": "2026-12-18",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "source": "BleepingComputer",
-      "date": "2026-12-18",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "source": "BleepingComputer",
-      "date": "2026-12-18",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
       "category": "SIGURNOST",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -273,31 +313,11 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "AI could spot early signs of Alzheimer’s in under a minute",
+      "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
       "source": "ScienceDaily",
-      "date": "2026-12-18",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
-      "source": "ScienceDaily",
-      "date": "2026-12-18",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "source": "The Verge AI",
       "date": "2026-12-17",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "category": "AI",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+      "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -307,46 +327,6 @@
       "source": "ScienceDaily",
       "date": "2026-12-17",
       "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-      "source": "ScienceDaily",
-      "date": "2026-12-17",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
-      "source": "ScienceDaily",
-      "date": "2026-12-16",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-      "source": "ScienceDaily",
-      "date": "2026-12-15",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-      "source": "ScienceDaily",
-      "date": "2026-12-14",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
