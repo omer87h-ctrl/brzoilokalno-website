@@ -1,53 +1,113 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "method": "automatski-rss",
   "stories": [
     {
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "source": "NASA",
-      "date": "2026-12-23",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "category": "NAUKA",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "source": "The Verge",
+      "date": "2026-12-24",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "source": "NASA",
-      "date": "2026-12-23",
-      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "category": "NAUKA",
+      "title": "The night sky is not your server farm",
+      "source": "The Verge",
+      "date": "2026-12-24",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Christmas in Low Earth Orbit",
-      "source": "NASA",
-      "date": "2026-12-23",
-      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-      "category": "NAUKA",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "source": "The Verge",
+      "date": "2026-12-24",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "source": "The Verge",
+      "date": "2026-12-24",
+      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "source": "The Verge",
+      "date": "2026-12-24",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "source": "The Verge",
+      "date": "2026-12-24",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-24",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "source": "BleepingComputer",
+      "date": "2026-12-24",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "source": "BleepingComputer",
+      "date": "2026-12-24",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "category": "SIGURNOST",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-23",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
       "title": "Claude is refusing to do a ton of math now",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-23",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -83,16 +143,6 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "This $99 phone has a vibe-codable OS",
-      "source": "The Verge AI",
-      "date": "2026-12-23",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
       "source": "The Verge",
       "date": "2026-12-23",
@@ -107,46 +157,6 @@
       "source": "The Verge",
       "date": "2026-12-23",
       "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "source": "The Verge",
-      "date": "2026-12-23",
-      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "source": "The Verge",
-      "date": "2026-12-23",
-      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "2026, shipped",
-      "source": "The Verge",
-      "date": "2026-12-23",
-      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
-      "source": "The Verge",
-      "date": "2026-12-23",
-      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
       "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -203,101 +213,11 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "source": "BleepingComputer",
-      "date": "2026-12-23",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "source": "BleepingComputer",
-      "date": "2026-12-23",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-23",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
       "source": "ScienceDaily",
       "date": "2026-12-23",
       "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
       "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "source": "NASA",
-      "date": "2026-12-22",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "source": "NASA",
-      "date": "2026-12-22",
-      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "source": "NASA",
-      "date": "2026-12-22",
-      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Space Out in the Large Magellanic Cloud",
-      "source": "NASA",
-      "date": "2026-12-22",
-      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "source": "The Verge AI",
-      "date": "2026-12-22",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "source": "The Verge AI",
-      "date": "2026-12-22",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
