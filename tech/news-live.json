@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "method": "automatski-rss",
   "stories": [
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "source": "The Verge",
+      "date": "2026-12-25",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "source": "The Verge",
+      "date": "2026-12-25",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "source": "The Verge",
+      "date": "2026-12-25",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
     {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "source": "The Verge",
@@ -24,20 +54,20 @@
     },
     {
       "title": "The night sky is not your server farm",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-24",
       "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
       "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-24",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -67,16 +97,6 @@
       "source": "The Verge",
       "date": "2026-12-24",
       "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "source": "The Verge",
-      "date": "2026-12-24",
-      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
       "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -167,16 +187,6 @@
       "source": "The Verge AI",
       "date": "2026-12-23",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "source": "The Verge AI",
-      "date": "2026-12-23",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
       "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
