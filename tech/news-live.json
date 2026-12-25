@@ -33,6 +33,16 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "source": "BleepingComputer",
+      "date": "2026-12-25",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "source": "The Verge",
       "date": "2026-12-24",
@@ -207,16 +217,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-23",
       "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "source": "BleepingComputer",
-      "date": "2026-12-23",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
       "category": "SIGURNOST",
       "kind": "vanjski",
       "origin": "automatski-rss",

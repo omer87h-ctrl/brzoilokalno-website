@@ -33,6 +33,16 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "source": "BleepingComputer",
+      "date": "2026-12-25",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "source": "The Verge",
       "date": "2026-12-24",
@@ -1787,16 +1797,6 @@
       "source": "ScienceDaily",
       "date": "2026-12-17",
       "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
-      "source": "ScienceDaily",
-      "date": "2026-12-17",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
