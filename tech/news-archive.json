@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "method": "RSS i urednicki odabrani linkovi",
   "stories": [
+    {
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "source": "The Verge",
+      "date": "2026-12-26",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "source": "The Verge",
+      "date": "2026-12-26",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
     {
       "title": "Jensen Huang and the dark side of the founder myth",
       "source": "The Verge",
@@ -1778,26 +1798,6 @@
       "date": "2026-12-17",
       "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
       "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-      "source": "ScienceDaily",
-      "date": "2026-12-17",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-      "source": "ScienceDaily",
-      "date": "2026-12-17",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-      "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."

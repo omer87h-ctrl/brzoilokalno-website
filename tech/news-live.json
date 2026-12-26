@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "method": "automatski-rss",
   "stories": [
+    {
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "source": "The Verge",
+      "date": "2026-12-26",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "source": "The Verge",
+      "date": "2026-12-26",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
     {
       "title": "Jensen Huang and the dark side of the founder myth",
       "source": "The Verge",
@@ -87,26 +107,6 @@
       "source": "The Verge",
       "date": "2026-12-24",
       "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "source": "The Verge",
-      "date": "2026-12-24",
-      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "source": "The Verge",
-      "date": "2026-12-24",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
       "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
