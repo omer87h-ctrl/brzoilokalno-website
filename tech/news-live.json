@@ -3,11 +3,51 @@
   "method": "automatski-rss",
   "stories": [
     {
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "source": "The Verge",
+      "date": "2026-12-27",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
       "title": "How China’s EVs became an existential threat to the US",
       "source": "The Verge",
       "date": "2026-12-27",
       "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
       "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "source": "BleepingComputer",
+      "date": "2026-12-27",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "source": "BleepingComputer",
+      "date": "2026-12-27",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+      "source": "ScienceDaily",
+      "date": "2026-12-27",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+      "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -153,16 +193,6 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "source": "The Verge",
-      "date": "2026-12-24",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "source": "BleepingComputer",
       "date": "2026-12-24",
@@ -177,26 +207,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-24",
       "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "source": "BleepingComputer",
-      "date": "2026-12-24",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "source": "BleepingComputer",
-      "date": "2026-12-24",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
       "category": "SIGURNOST",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -287,16 +297,6 @@
       "source": "ScienceDaily",
       "date": "2026-12-21",
       "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Scientists discover a hidden weakness in “forever chemicals”",
-      "source": "ScienceDaily",
-      "date": "2026-12-20",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
