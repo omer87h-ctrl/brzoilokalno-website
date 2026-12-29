@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "method": "automatski-rss",
   "stories": [
     {
@@ -43,6 +43,16 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "source": "The Verge",
+      "date": "2026-12-28",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
       "title": "Springer Nature’s websites have been offline for days after a cyberattack",
       "source": "The Verge",
       "date": "2026-12-28",
@@ -68,6 +78,36 @@
       "date": "2026-12-28",
       "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
       "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "source": "BleepingComputer",
+      "date": "2026-12-28",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "source": "BleepingComputer",
+      "date": "2026-12-28",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-28",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "category": "SIGURNOST",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -123,31 +163,21 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "source": "The Verge",
-      "date": "2026-12-27",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "category": "TEHNOLOGIJA",
+      "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+      "source": "ScienceDaily",
+      "date": "2026-12-28",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+      "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "source": "BleepingComputer",
-      "date": "2026-12-27",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "source": "BleepingComputer",
-      "date": "2026-12-27",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "category": "SIGURNOST",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "source": "ScienceDaily",
+      "date": "2026-12-28",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -158,16 +188,6 @@
       "date": "2026-12-27",
       "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
       "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "source": "BleepingComputer",
-      "date": "2026-12-26",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "category": "SIGURNOST",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -253,30 +273,10 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "This bacteria-powered computer gets more powerful as it grows",
-      "source": "ScienceDaily",
-      "date": "2026-12-22",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
       "source": "ScienceDaily",
       "date": "2026-12-21",
       "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Scientists discover a better way to make materials glow in the dark",
-      "source": "ScienceDaily",
-      "date": "2026-12-21",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
