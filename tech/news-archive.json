@@ -24,20 +24,20 @@
     },
     {
       "title": "A guide to Congress’ big plans for Big Tech",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-29",
       "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-29",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -128,6 +128,116 @@
       "date": "2026-12-29",
       "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
       "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "source": "NASA",
+      "date": "2026-12-29",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "source": "NASA",
+      "date": "2026-12-29",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "source": "The Verge",
+      "date": "2026-12-29",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "source": "The Verge",
+      "date": "2026-12-29",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "source": "The Verge",
+      "date": "2026-12-29",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "source": "The Verge",
+      "date": "2026-12-29",
+      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-29",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "source": "BleepingComputer",
+      "date": "2026-12-29",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-29",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Even a broken link can trigger a dangerous AI “meltdown”",
+      "source": "ScienceDaily",
+      "date": "2026-12-29",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The “impossible” LED breakthrough that could change everything",
+      "source": "ScienceDaily",
+      "date": "2026-12-29",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -1688,116 +1798,6 @@
       "date": "2026-12-18",
       "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
       "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Space Station Festivities",
-      "source": "NASA",
-      "date": "2026-12-18",
-      "url": "https://www.nasa.gov/image-article/space-station-festivities/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "source": "NASA",
-      "date": "2026-12-18",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "source": "NASA",
-      "date": "2026-12-18",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "source": "NASA",
-      "date": "2026-12-18",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-      "source": "NASA",
-      "date": "2026-12-18",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "LEAP: Legged Exploration Across the Plume",
-      "source": "NASA",
-      "date": "2026-12-18",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "source": "The Verge AI",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "source": "The Verge",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "source": "The Verge",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "007 First Light is getting a sequel",
-      "source": "The Verge",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The Snap Specs are a disaster",
-      "source": "The Verge",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-      "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."

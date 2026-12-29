@@ -3,6 +3,36 @@
   "method": "automatski-rss",
   "stories": [
     {
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "source": "NASA",
+      "date": "2026-12-29",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "source": "NASA",
+      "date": "2026-12-29",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "source": "The Verge",
+      "date": "2026-12-29",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
       "title": "PlayStation has been training AI on your personal data for months",
       "source": "The Verge",
       "date": "2026-12-29",
@@ -24,19 +54,49 @@
     },
     {
       "title": "A guide to Congress’ big plans for Big Tech",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-29",
       "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-29",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "category": "AI",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "source": "The Verge",
+      "date": "2026-12-29",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "source": "The Verge",
+      "date": "2026-12-29",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "source": "The Verge",
+      "date": "2026-12-29",
+      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
       "category": "TEHNOLOGIJA",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -63,11 +123,31 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "The movies we couldn’t stop talking about in 2026",
-      "source": "The Verge",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "source": "BleepingComputer",
       "date": "2026-12-29",
-      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-      "category": "TEHNOLOGIJA",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "source": "BleepingComputer",
+      "date": "2026-12-29",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "source": "BleepingComputer",
+      "date": "2026-12-29",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "category": "SIGURNOST",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -123,11 +203,21 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "source": "BleepingComputer",
+      "title": "Even a broken link can trigger a dangerous AI “meltdown”",
+      "source": "ScienceDaily",
       "date": "2026-12-29",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "category": "SIGURNOST",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "The “impossible” LED breakthrough that could change everything",
+      "source": "ScienceDaily",
+      "date": "2026-12-29",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -183,46 +273,6 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "The AI race to where?",
-      "source": "The Verge AI",
-      "date": "2026-12-28",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "source": "The Verge",
-      "date": "2026-12-28",
-      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "source": "BleepingComputer",
-      "date": "2026-12-28",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "source": "BleepingComputer",
-      "date": "2026-12-28",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
       "source": "ScienceDaily",
       "date": "2026-12-28",
@@ -273,30 +323,10 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-      "source": "ScienceDaily",
-      "date": "2026-12-23",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
       "source": "ScienceDaily",
       "date": "2026-12-22",
       "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
-      "source": "ScienceDaily",
-      "date": "2026-12-21",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
       "category": "NAUKA",
       "kind": "vanjski",
       "origin": "automatski-rss",
