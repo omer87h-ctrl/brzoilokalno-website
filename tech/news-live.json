@@ -1,7 +1,57 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "method": "automatski-rss",
   "stories": [
+    {
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "source": "NASA",
+      "date": "2027-01-01",
+      "url": "https://www.nasa.gov/news-release/nasa/",
+      "category": "NAUKA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "source": "The Verge",
+      "date": "2027-01-01",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "source": "The Verge",
+      "date": "2027-01-01",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "What to expect at CES 2027",
+      "source": "The Verge",
+      "date": "2027-01-01",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "category": "TEHNOLOGIJA",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "source": "BleepingComputer",
+      "date": "2027-01-01",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "category": "SIGURNOST",
+      "kind": "vanjski",
+      "origin": "automatski-rss",
+      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
+    },
     {
       "title": "Artemis III SLS Short Stack Rolls Out",
       "source": "NASA",
@@ -133,21 +183,11 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Snowy Chicago",
-      "source": "NASA",
-      "date": "2026-12-30",
-      "url": "https://www.nasa.gov/image-article/snowy-chicago/",
-      "category": "NAUKA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "date": "2026-12-30",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "category": "TEHNOLOGIJA",
+      "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
@@ -193,26 +233,6 @@
       "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
     },
     {
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "source": "The Verge",
-      "date": "2026-12-30",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "source": "The Verge",
-      "date": "2026-12-30",
-      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "category": "TEHNOLOGIJA",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
       "source": "BleepingComputer",
       "date": "2026-12-30",
@@ -227,16 +247,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-30",
       "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "category": "SIGURNOST",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "source": "BleepingComputer",
-      "date": "2026-12-30",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
       "category": "SIGURNOST",
       "kind": "vanjski",
       "origin": "automatski-rss",
@@ -267,16 +277,6 @@
       "source": "The Verge AI",
       "date": "2026-12-29",
       "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "category": "AI",
-      "kind": "vanjski",
-      "origin": "automatski-rss",
-      "description": "Naslov iz izdavačevog RSS izvora. Otvori original."
-    },
-    {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "source": "The Verge AI",
-      "date": "2026-12-29",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "category": "AI",
       "kind": "vanjski",
       "origin": "automatski-rss",
